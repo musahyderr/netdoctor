@@ -149,3 +149,7 @@ See [SECURITY.md](SECURITY.md) to report a problem privately.
 ## License
 
 [MIT](LICENSE) © Syed Musa Hyder. Provided "as is", without warranty of any kind.
+
+## Built with Claude Code
+
+netdoctor is built by one developer working with [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, for planning, code, tests and docs. Commits made together with Claude credit it as a co-author.
